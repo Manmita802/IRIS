@@ -1,0 +1,9 @@
+.venv/
+venv/
+iris_env/
+backend/venv/
+backend/iris_env/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
